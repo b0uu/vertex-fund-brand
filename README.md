@@ -9,6 +9,7 @@ vertex-fund-brand/
 ├── README.md
 ├── brand-assets/                ← TEAM DOWNLOADS: logos (SVG/PNG), social images, favicons, colors, fonts, photos
 ├── brand-guidelines.md          ← the manual (read this first)
+├── posts/                       ← one folder per published post (design, assets, export, caption) + how-to
 ├── site-contradictions.md       ← where vertexumd.com disagrees with the system (no site changes made)
 ├── tools/
 │   ├── make_logos.py            ← regenerates outlined logo SVGs from the STIX font files

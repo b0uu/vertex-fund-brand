@@ -68,7 +68,12 @@ CHECK_JS = r"""
     const pct = Math.round(100 * best / rows.length);
     if (pct > 25) out.push([i, 'dead-zone', 'board', pct + '% of the height is empty in one band']);
   });
-  return {count: boards.length, findings: out, fonts: [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family)};
+  const fonts = [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family);
+  ['EB Garamond', 'STIX Two Text', 'DM Mono'].forEach(n => { try { if (document.fonts.check(`16px "${n}"`) && isInstalled(n)) fonts.push(n); } catch (e) {} });
+  function isInstalled(n) {  // compare glyph widths against a fallback to see if the face is really present
+    const c = document.createElement('canvas').getContext('2d'); const t = 'Hamburgefonstiv 0123456789';
+    c.font = '40px monospace'; const a = c.measureText(t).width; c.font = `40px "${n}", monospace`; return c.measureText(t).width !== a; }
+  return {count: boards.length, findings: out, fonts};
 }
 """.replace('%ALLOWED%', str(list(ALLOWED_FONTS)))
 
