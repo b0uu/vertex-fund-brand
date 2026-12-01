@@ -22,6 +22,7 @@ One folder per post: `YYYY-MM-DD-short-name/`. Each folder keeps everything need
 2. **Pick the reference.** Today the approved layout is P1 Statement:
    - **Interest Meeting variant:** gold photo band, wordmark, partner row. Use it for announcements.
    - **Photo cover variant:** full-colour photo. Use it for thank-yous and recaps.
+   - **Light, no photo:** for smaller or bonus events, like the Dec 2 resume workshop. Collab header, upright type, perk line in red.
 3. **Copy the last similar post folder** (e.g. this one) and rename it.
 4. **Edit `post.html`:**
    - Change the headline, the two detail lines and the italic line.
@@ -45,6 +46,6 @@ One folder per post: `YYYY-MM-DD-short-name/`. Each folder keeps everything need
 Or ask Claude (with the `vertex-brand-guidelines` skill installed): *"Make a post for [event] using the Interest Meeting layout, partner [name], here's their logo."*
 
 ## Collab rules
-- **Who goes first:** when we host, Vertex Fund is the wordmark at the top and the partner goes in the partner row ("In collaboration with"). When they host, ask whether they want to design it.
+- **Who goes first:** when we host, the header reads **Vertex Fund × [Partner]**, with our mark and name first and theirs second at the same height, like the Dec 2 post. When they host, ask whether they want to design it.
 - **Partner logo:** use their real logo file in its own colours, on a paper (`#FAFAF8`) tile if it has a white background or dark parts. Never recolour it, and never lock it up with our mark.
 - **Their brand colours** stay inside their logo only.
